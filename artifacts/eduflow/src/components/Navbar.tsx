@@ -1,6 +1,7 @@
-import { Bell, Search, LogOut, ChevronDown } from "lucide-react";
+import { Bell, Search, LogOut, ChevronDown, Sun, Moon } from "lucide-react";
 import { useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
+import { useTheme } from "@/contexts/ThemeContext";
 import { NOTIFICATIONS } from "@/data/mockData";
 import { useLocation } from "wouter";
 import {
@@ -15,6 +16,7 @@ import { Badge } from "@/components/ui/badge";
 
 export default function Navbar() {
   const { currentUser, logout } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const [, setLocation] = useLocation();
   const [searchValue, setSearchValue] = useState("");
   const unread = NOTIFICATIONS.filter((n) => !n.read).length;
@@ -43,7 +45,7 @@ export default function Navbar() {
   };
 
   return (
-    <header className="h-16 bg-white border-b border-border flex items-center px-6 gap-4 sticky top-0 z-10">
+    <header className="h-16 bg-card border-b border-border flex items-center px-6 gap-4 sticky top-0 z-10">
       <div className="flex-1 max-w-md">
         <div className="relative">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
@@ -59,6 +61,25 @@ export default function Navbar() {
       </div>
 
       <div className="flex items-center gap-3">
+        <button
+          onClick={toggleTheme}
+          title={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+          className="relative p-2 rounded-lg hover:bg-muted transition-colors group"
+        >
+          <span className="relative w-5 h-5 flex items-center justify-center">
+            <Sun
+              className={`w-5 h-5 text-muted-foreground transition-all duration-300 ${
+                theme === "dark" ? "opacity-100 rotate-0 scale-100" : "opacity-0 rotate-90 scale-50 absolute"
+              }`}
+            />
+            <Moon
+              className={`w-5 h-5 text-muted-foreground transition-all duration-300 ${
+                theme === "light" ? "opacity-100 rotate-0 scale-100" : "opacity-0 -rotate-90 scale-50 absolute"
+              }`}
+            />
+          </span>
+        </button>
+
         <Popover>
           <PopoverTrigger asChild>
             <button

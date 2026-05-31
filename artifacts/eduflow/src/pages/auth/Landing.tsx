@@ -1,13 +1,15 @@
 import { useLocation } from "wouter";
-import { BookOpen, CheckCircle, Clock, Brain, GraduationCap, Users, Award } from "lucide-react";
+import { BookOpen, CheckCircle, Clock, Brain, GraduationCap, Users, Award, Sun, Moon } from "lucide-react";
+import { useTheme } from "@/contexts/ThemeContext";
 
 export default function Landing() {
   const [, setLocation] = useLocation();
+  const { theme, toggleTheme } = useTheme();
 
   return (
     <div className="min-h-screen bg-background">
       {/* Navbar */}
-      <header className="bg-white border-b border-border px-8 py-4 flex items-center justify-between sticky top-0 z-10">
+      <header className="bg-card border-b border-border px-8 py-4 flex items-center justify-between sticky top-0 z-10">
         <div className="flex items-center gap-2">
           <div className="w-9 h-9 rounded-lg bg-primary flex items-center justify-center">
             <BookOpen className="w-5 h-5 text-white" />
@@ -15,6 +17,17 @@ export default function Landing() {
           <span className="text-xl font-bold text-secondary">EduFlow</span>
         </div>
         <div className="flex items-center gap-3">
+          <button
+            onClick={toggleTheme}
+            title={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+            className="p-2 rounded-lg hover:bg-muted transition-colors"
+          >
+            {theme === "light" ? (
+              <Moon className="w-5 h-5 text-muted-foreground" />
+            ) : (
+              <Sun className="w-5 h-5 text-muted-foreground" />
+            )}
+          </button>
           <button
             data-testid="button-login-nav"
             onClick={() => setLocation("/login")}

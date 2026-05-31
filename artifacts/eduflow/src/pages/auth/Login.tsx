@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { useLocation } from "wouter";
-import { BookOpen, Eye, EyeOff, AlertCircle } from "lucide-react";
+import { BookOpen, Eye, EyeOff, AlertCircle, Sun, Moon } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
+import { useTheme } from "@/contexts/ThemeContext";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -16,6 +17,7 @@ type FormValues = z.infer<typeof schema>;
 
 export default function Login() {
   const { login } = useAuth();
+  const { theme, toggleTheme } = useTheme();
   const [, setLocation] = useLocation();
   const [showPassword, setShowPassword] = useState(false);
   const [loginError, setLoginError] = useState("");
@@ -78,7 +80,18 @@ export default function Login() {
       </div>
 
       {/* Right panel */}
-      <div className="flex-1 flex items-center justify-center p-8">
+      <div className="flex-1 flex items-center justify-center p-8 relative">
+        <button
+          onClick={toggleTheme}
+          title={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
+          className="absolute top-4 right-4 p-2 rounded-lg hover:bg-muted transition-colors"
+        >
+          {theme === "light" ? (
+            <Moon className="w-5 h-5 text-muted-foreground" />
+          ) : (
+            <Sun className="w-5 h-5 text-muted-foreground" />
+          )}
+        </button>
         <div className="w-full max-w-md">
           <div className="lg:hidden flex items-center gap-2 mb-8">
             <div className="w-9 h-9 rounded-lg bg-primary flex items-center justify-center">
