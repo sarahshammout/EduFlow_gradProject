@@ -1,0 +1,237 @@
+You are a senior UX designer specializing in academic productivity platforms. build a complete prototype for EduFlow (frontend only )— a web-based educational management platform for university students and supervisors.
+
+<context>
+EduFlow is a React.js / Next.js web app with the following confirmed user roles:
+- Student (regular): task management, study timer, notifications, AI assistant, schedule
+- Graduate Student: all student features + graduation project submission/resubmission
+- Supervisor: feedback on submissions, student search by username, progress monitoring
+- Admin: user management
+
+Design system — apply consistently across ALL screens:
+Primary:       #1B2A6B  (Navy Blue)
+Secondary:     #3D1A6E  (Dark Purple)
+Accent:        #6C4FBF  (Mid Purple — buttons, CTAs, active states)
+Background:    #F4F6FB  (Light Gray-Blue)
+Surface:       #FFFFFF  (Cards, modals, panels)
+Text Primary:  #0F172A  (Near Black)
+Text Muted:    #64748B  (Slate Gray — subtitles, placeholders)
+Success:       #22C55E
+Warning:       #F59E0B
+Error:         #EF4444
+Border:        #E2E8F0
+
+Typography: Inter or equivalent sans-serif. Headings bold, body regular.
+Corner radius: 12px cards, 8px inputs, 6px badges.
+Sidebar: Navy Blue (#1B2A6B) with white icons and labels.
+Top navbar: White with Navy Blue logo and Dark Purple accent highlights.
+Primary buttons: Dark Purple (#3D1A6E) fill, white text, Mid Purple (#6C4FBF) on hover.
+Active nav item: Mid Purple (#6C4FBF) background pill.
+
+ALL screens MUST apply this design system. No default Figma colors.
+
+Full screen inventory — build ALL of the following:
+
+AUTH SCREENS
+  A1 — Landing / Welcome page (EduFlow hero, login + register CTAs)
+  A2 — Register (name, email, password, role selector: Student / Graduate / Supervisor)
+  A3 — Login (email, password, forgot password link)
+  A4 — Login Error state (wrong credentials inline error)
+  A5 — Forgot Password (email entry)
+  A6 — Email Sent Confirmation (static success message)
+
+STUDENT SCREENS
+  S1 — Student Dashboard (task summary, study streak, upcoming deadlines, AI tip card, progress ring)
+  S2 — Task List (all tasks, filter by course/status, sort by deadline)
+  S3 — Add Task (form: title, deadline, course — with validation)
+  S4 — Add Task Error (missing title inline error)
+  S5 — Edit Task (pre-filled form)
+  S6 — Delete Task Confirmation (modal overlay)
+  S7 — Task Deleted Success (toast notification on Task List)
+  S8 — Schedule / Calendar View (weekly view, tasks mapped to dates)
+  S9 — Study Timer (start/pause/stop, session log below)
+  S10 — Study Timer Running state (timer ticking, stop button active)
+  S11 — Study Session Saved (toast on stop)
+  S12 — Notifications Center (list of deadline alerts, feedback alerts, unread badges)
+  S13 — AI Assistant (chat-style interface, prompt input, recommendation cards)
+  S14 — Progress Tracker (course-by-course progress bars, gamification points, badges earned)
+  S15 — Profile / Settings (name, email, avatar, password change)
+
+GRADUATE STUDENT SCREENS (extends all Student screens, adds:)
+
+  G1 — Graduation Project Dashboard — GANTT CHART VIEW
+       Layout and content requirements:
+       - Full-width Gantt chart as the hero element of the page
+       - Y-axis: project phases listed vertically (see phase list below)
+       - X-axis: timeline in weeks, spanning the full project semester
+       - Each phase rendered as a horizontal colored bar:
+           Completed phases:      #22C55E (Success Green)
+           In-progress phase:     #6C4FBF (Mid Purple) with animated pulse indicator
+           Upcoming phases:       #1B2A6B (Navy Blue) at 40% opacity
+           Blocked/delayed phase: #EF4444 (Error Red)
+       - Each bar is CLICKABLE — tapping a phase bar navigates to that phase's detail page
+       - Current date marker: vertical dashed line in #F59E0B (Warning Amber) across all rows
+       - Above the Gantt: project title, supervisor name, overall completion percentage ring,
+         and status badge (On Track / At Risk / Delayed) in appropriate color
+       - Below the Gantt: summary row showing counts —
+         Completed X / In Progress X / Upcoming X / Blocked X
+
+       Project phases shown on the Gantt (one bar per phase, in this order):
+         Phase 1 — Topic Selection & Approval
+         Phase 2 — Literature Review
+         Phase 3 — Requirements Engineering
+         Phase 4 — System Design & Architecture
+         Phase 5 — Prototype / UI Design
+         Phase 6 — Implementation
+         Phase 7 — Testing & QA
+         Phase 8 — Final Submission & Defense Preparation
+
+  G2 — Phase Detail Page (one reusable template, instanced for each phase)
+       Triggered by clicking any phase bar on G1.
+       Layout and content requirements:
+       - Back button (← Back to Project Dashboard) at top left, returns to G1
+       - Phase header: phase number + name, status badge, date range (start → end)
+       - Progress bar showing phase-level completion percentage in #6C4FBF
+       - Four-section body:
+           [Section 1] Phase Overview
+             — Description of what this phase involves
+             — Deliverables checklist (checkboxes, checked items in #22C55E)
+           [Section 2] Submission Panel
+             — File upload dropzone (PDF / DOCX only)
+             — Notes field (textarea)
+             — Submit button (#3D1A6E fill)
+             — If already submitted: show submission card with filename,
+               timestamp, and status badge (Pending Review / Approved / Needs Revision)
+           [Section 3] Supervisor Feedback
+             — If feedback exists: display comment card with supervisor name,
+               date, and written feedback in a #F4F6FB background card
+             — If no feedback yet: empty state (C3) with message
+               "Your supervisor hasn't reviewed this phase yet"
+           [Section 4] Phase Activity Log
+             — Chronological list of events: submitted, feedback received,
+               resubmitted, approved — each with timestamp and actor name
+       - Bottom action bar: Resubmit button (visible only if status = Needs Revision)
+
+       Create separate named instances for each phase:
+         G2a — Phase Detail: Topic Selection & Approval
+         G2b — Phase Detail: Literature Review
+         G2c — Phase Detail: Requirements Engineering
+         G2d — Phase Detail: System Design & Architecture
+         G2e — Phase Detail: Prototype / UI Design
+         G2f — Phase Detail: Implementation
+         G2g — Phase Detail: Testing & QA
+         G2h — Phase Detail: Final Submission & Defense Preparation
+
+  G3 — Unsupported File Format Error (inline error on upload within G2 submission panel)
+  G4 — Submission Success (toast confirmation with phase name + timestamp, overlaid on G2)
+  G5 — Resubmit Project (same G2 layout, previous submission shown above upload zone)
+  G6 — Submission History (full timeline across all phases — each entry shows phase name,
+        file, date, status badge; clicking an entry opens the relevant G2x page)
+  G7 — Feedback Received (notification-triggered view: supervisor comment highlighted,
+        routes to the relevant G2x phase detail page)
+
+SUPERVISOR SCREENS
+  SV1 — Supervisor Dashboard (pending reviews count, recent student activity, quick actions)
+  SV2 — Student List (all assigned students, search bar, status badges)
+  SV3 — Search by Username (input field, results card, no-result state)
+  SV4 — No User Found state (error message inline)
+  SV5 — Student Profile View (name, role, project status, Gantt summary thumbnail linking to G1)
+  SV6 — View Submission (file preview placeholder, submission notes, feedback form)
+  SV7 — Submit Feedback (textarea, submit button)
+  SV8 — Feedback Submitted Success (confirmation toast)
+  SV9 — Supervisor Notifications (alerts for new submissions, resubmissions)
+  SV10 — Supervisor Profile / Settings
+
+ADMIN SCREENS
+  AD1 — Admin Dashboard (total users count, active projects, system health cards)
+  AD2 — User Management Table (list all users, role badges, enable/disable toggle)
+  AD3 — Add New User (form: name, email, role)
+  AD4 — Disable User Confirmation (modal)
+
+SHARED / GLOBAL COMPONENTS (design as reusable component frames)
+  C1 — Sidebar Navigation (role-aware: different items per role)
+  C2 — Top Navbar (logo, search, notification bell, avatar)
+  C3 — Empty State (no tasks, no submissions, no results)
+  C4 — Toast Notification (success, error, warning variants)
+  C5 — Modal Overlay (generic confirm/cancel)
+  C6 — Loading Skeleton (card placeholder)
+  C7 — Gantt Phase Bar (component: label, color state, click affordance chevron)
+  C8 — Phase Status Badge (On Track / At Risk / Delayed / Approved / Needs Revision)
+</context>
+
+<task>
+Produce a complete Figma prototype plan with all six sections below:
+
+1. PROTOTYPE SCOPE
+   — Confirm all screens above are in scope as interactive or static
+   — Mark G1 (Gantt Dashboard) and all G2a–G2h (Phase Detail pages) as FULLY INTERACTIVE
+   — Mark highest-priority flows (task management, project submission, supervisor feedback,
+     Gantt phase navigation) as fully interactive
+   — Mark lower-risk screens (admin, settings, loading states) as static/placeholder
+   — Justify each decision
+
+2. INTERACTION SPECIFICATION
+   For every interactive element across all screens specify:
+   - Trigger (click, form submit, hover, drag)
+   - Source frame name (use exact frame ID convention: Role_Screen_State)
+   - Destination frame name
+   - Animation (Instant / Dissolve / Push Left / Push Right / Slide Up)
+   - Timing in ms
+   - Reset after use (Yes / No)
+
+   MUST include all eight Gantt phase bar click interactions:
+     Phase 1 bar click → G2a (Push Right, 300ms)
+     Phase 2 bar click → G2b (Push Right, 300ms)
+     ... and so on through Phase 8 → G2h
+   MUST include back button interaction on every G2x page → G1 (Push Left, 300ms)
+
+3. PROTOTYPE FLOW DIAGRAM
+   Full screen-to-screen path for each user role.
+   Format:
+   [Frame Name]
+     → Action → [Destination Frame]
+   Cover all four roles. For Graduate Student, show the full Gantt → Phase Detail → 
+   Submission → Feedback loop explicitly.
+
+4. TEST TASK SCRIPTS (8 tasks minimum — cover all roles)
+   Include at least 2 tasks specifically for the Gantt flow:
+     Task A: Graduate student reviews overall project progress on the Gantt and 
+             navigates into a specific phase to check supervisor feedback
+     Task B: Graduate student submits a file for a phase and sees the confirmation
+   Each script must include:
+   - User role
+   - Scenario text (no directional language)
+   - What to observe
+   - Binary success criterion
+
+5. FIGMA SETUP GUIDE
+   - Starting frame: A1 (Landing)
+   - Device preview: Desktop 1440px wide
+   - Background: #F4F6FB
+   - Prototype type: Presentation
+   - Apply design system tokens as Figma local styles
+   - Note: G1 Gantt chart should be set to horizontal scroll if content exceeds viewport
+   - Reset instructions between participants
+
+6. BUILD vs FAKE TABLE
+   For every screen listed in the inventory: mark Build (interactive) or Fake (static).
+   Include one-line rationale per screen.
+   Format as a table: Screen ID | Screen Name | Build / Fake | Rationale
+
+CONSTRAINTS:
+— G1 Gantt phase bars MUST be individually clickable with named destinations (G2a through G2h)
+— Every G2x page MUST have a working back button returning to G1
+— Phase status colors MUST match the design system exactly — no approximations
+— Apply the full color system to every screen — reference hex values explicitly
+— NEVER use default Figma blue or gray
+— Every interaction MUST have a named destination frame — no dead ends
+— All frame names MUST follow the convention: [Role]_[Screen]_[State]
+— Empty states (C3) MUST appear wherever a list could be empty
+— Toast notifications (C4) MUST appear after every confirmable or destructive action
+</task>
+
+<output_format>
+Deliver all six sections in order using the exact headers above.
+Use tables for Section 2 (Interaction Spec) and Section 6 (Build vs Fake).
+Use indented arrow notation for Section 3 (Flow Diagram).
+Reference frame IDs (e.g. G1, G2a, G2f) consistently throughout all sections.
+</output_format>
