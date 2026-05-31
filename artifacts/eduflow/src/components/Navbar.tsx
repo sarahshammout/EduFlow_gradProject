@@ -45,8 +45,12 @@ export default function Navbar() {
   };
 
   return (
-    <header className="h-16 bg-card border-b border-border flex items-center px-6 gap-4 sticky top-0 z-10">
-      <div className="flex-1 max-w-md">
+    <header className="h-16 bg-card border-b border-border flex items-center px-6 sticky top-0 z-10">
+      {/* Left spacer */}
+      <div className="flex-1" />
+
+      {/* Center search */}
+      <div className="w-full max-w-sm">
         <div className="relative">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <input
@@ -60,7 +64,8 @@ export default function Navbar() {
         </div>
       </div>
 
-      <div className="flex items-center gap-3">
+      {/* Right controls */}
+      <div className="flex-1 flex items-center justify-end gap-3">
         <button
           onClick={toggleTheme}
           title={theme === "light" ? "Switch to dark mode" : "Switch to light mode"}
