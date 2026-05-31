@@ -204,16 +204,16 @@
   --popover-border: 220 30% 20%;
 
   /* Primary — luminous indigo, pops on dark */
-  --primary: 238 65% 62%;
+  --primary: 238 65% 65%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary — bright steel-blue */
-  --secondary: 225 55% 42%;
-  --secondary-foreground: 0 0% 100%;
+  /* Secondary — light steel-blue so text-secondary headings are readable on dark bg */
+  --secondary: 216 38% 82%;
+  --secondary-foreground: 222 38% 10%;
 
   /* Muted — subtle but distinct from card */
   --muted: 220 28% 15%;
-  --muted-foreground: 215 22% 64%;
+  --muted-foreground: 215 22% 72%;
 
   /* Accent — vivid indigo-blue */
   --accent: 238 65% 62%;
