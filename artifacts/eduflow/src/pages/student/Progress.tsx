@@ -36,7 +36,7 @@ export default function Progress() {
 
         {/* Points + Level */}
         <div className="bg-gradient-to-br from-secondary to-primary text-white rounded-2xl p-8 flex items-center gap-8">
-          <div className="w-24 h-24 bg-white/20 rounded-full flex items-center justify-center flex-shrink-0">
+          <div className="w-24 h-24 bg-card/20 rounded-full flex items-center justify-center flex-shrink-0">
             <Trophy className="w-12 h-12 text-yellow-300" />
           </div>
           <div className="flex-1">
@@ -47,7 +47,7 @@ export default function Progress() {
                 <span>{pointsInLevel} XP</span>
                 <span>500 XP to next level</span>
               </div>
-              <div className="h-2.5 bg-white/20 rounded-full overflow-hidden">
+              <div className="h-2.5 bg-card/20 rounded-full overflow-hidden">
                 <div
                   className="h-full rounded-full bg-yellow-300"
                   style={{ width: `${(pointsInLevel / 500) * 100}%` }}
@@ -63,7 +63,7 @@ export default function Progress() {
         </div>
 
         {/* Course progress */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Course Progress</h2>
           <div className="space-y-5">
             {COURSE_PROGRESS.map((cp) => (
@@ -97,7 +97,7 @@ export default function Progress() {
         </div>
 
         {/* Badges */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Achievements</h2>
           <div className="grid grid-cols-3 gap-4">
             {BADGES.map((badge) => (

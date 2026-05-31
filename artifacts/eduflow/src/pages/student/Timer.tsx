@@ -77,7 +77,7 @@ export default function Timer() {
             { label: "Sessions Today", value: sessions.filter((s) => s.date === new Date().toISOString().split("T")[0]).length, icon: <BookOpen className="w-4 h-4" /> },
             { label: "Total This Week", value: `${Math.floor(sessions.reduce((a, s) => a + s.duration, 0) / 60)}h`, icon: <Clock className="w-4 h-4" /> },
           ].map((stat) => (
-            <div key={stat.label} className="bg-white border border-border rounded-xl p-5 flex items-center gap-4">
+            <div key={stat.label} className="bg-card border border-border rounded-xl p-5 flex items-center gap-4">
               <div className="w-10 h-10 bg-accent/10 rounded-lg flex items-center justify-center text-accent">
                 {stat.icon}
               </div>
@@ -89,7 +89,7 @@ export default function Timer() {
           ))}
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-10 flex flex-col items-center gap-8">
+        <div className="bg-card border border-border rounded-xl p-10 flex flex-col items-center gap-8">
           {/* Course selector */}
           {timerState === "idle" && (
             <div className="w-full max-w-xs">
@@ -98,7 +98,7 @@ export default function Timer() {
                 data-testid="select-timer-course"
                 value={selectedCourse}
                 onChange={(e) => setSelectedCourse(e.target.value)}
-                className="w-full px-4 py-2.5 border border-border rounded-lg text-sm text-center focus:outline-none focus:ring-2 focus:ring-ring bg-white font-medium text-secondary"
+                className="w-full px-4 py-2.5 border border-border rounded-lg text-sm text-center focus:outline-none focus:ring-2 focus:ring-ring bg-card font-medium text-secondary"
               >
                 {COURSES.map((c) => <option key={c} value={c}>{c}</option>)}
               </select>
@@ -195,7 +195,7 @@ export default function Timer() {
         </div>
 
         {/* Session log */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4">Session Log</h2>
           {sessions.length === 0 ? (
             <div className="text-center py-8 text-muted-foreground text-sm">No sessions recorded yet</div>

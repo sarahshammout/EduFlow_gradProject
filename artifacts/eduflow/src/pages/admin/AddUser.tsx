@@ -60,7 +60,7 @@ export default function AddUser() {
           <p className="text-muted-foreground text-sm mt-1">Create a new user account in the EduFlow system</p>
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-8">
+        <div className="bg-card border border-border rounded-xl p-8">
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <FormField

@@ -94,7 +94,7 @@ export default function PhaseDetail() {
             Back to Project Dashboard
           </button>
 
-          <div className="bg-white border border-border rounded-xl p-6">
+          <div className="bg-card border border-border rounded-xl p-6">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <div className="flex items-center gap-3 mb-2">
@@ -132,7 +132,7 @@ export default function PhaseDetail() {
         </div>
 
         {/* Section 1: Overview */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-3 flex items-center gap-2">
             <FileText className="w-4 h-4 text-accent" />
             Phase Overview
@@ -156,7 +156,7 @@ export default function PhaseDetail() {
         </div>
 
         {/* Section 2: Submission */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4 flex items-center gap-2">
             <Upload className="w-4 h-4 text-accent" />
             Submission Panel
@@ -238,7 +238,7 @@ export default function PhaseDetail() {
         </div>
 
         {/* Section 3: Supervisor Feedback */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4 flex items-center gap-2">
             <MessageSquare className="w-4 h-4 text-accent" />
             Supervisor Feedback
@@ -272,7 +272,7 @@ export default function PhaseDetail() {
         </div>
 
         {/* Section 4: Activity Log */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4 flex items-center gap-2">
             <Activity className="w-4 h-4 text-accent" />
             Phase Activity Log

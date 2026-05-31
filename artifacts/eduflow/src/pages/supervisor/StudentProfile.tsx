@@ -47,7 +47,7 @@ export default function StudentProfile() {
             Back to Students
           </button>
 
-          <div className="bg-white border border-border rounded-xl p-6 flex items-start gap-6">
+          <div className="bg-card border border-border rounded-xl p-6 flex items-start gap-6">
             <div className="w-20 h-20 rounded-full bg-secondary flex items-center justify-center text-white text-2xl font-bold flex-shrink-0">
               {student.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
             </div>
@@ -71,7 +71,7 @@ export default function StudentProfile() {
         </div>
 
         {student.role === "graduate" && student.projectTitle && (
-          <div className="bg-white border border-border rounded-xl p-6 space-y-4">
+          <div className="bg-card border border-border rounded-xl p-6 space-y-4">
             <div className="flex items-start justify-between">
               <div>
                 <h2 className="font-semibold text-secondary">Graduation Project</h2>
@@ -133,7 +133,7 @@ export default function StudentProfile() {
           </div>
         )}
 
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4">Quick Actions</h2>
           <div className="flex gap-3">
             <button

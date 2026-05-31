@@ -72,7 +72,7 @@ export default function Profile() {
         </div>
 
         {/* Avatar */}
-        <div className="bg-white border border-border rounded-xl p-8 flex items-center gap-6">
+        <div className="bg-card border border-border rounded-xl p-8 flex items-center gap-6">
           <div className="relative">
             <div className="w-20 h-20 rounded-full bg-primary flex items-center justify-center text-white text-2xl font-bold">
               {currentUser ? getInitials(currentUser.name) : "?"}
@@ -94,7 +94,7 @@ export default function Profile() {
         </div>
 
         {/* Profile form */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Personal Information</h2>
           <Form {...profileForm}>
             <form onSubmit={profileForm.handleSubmit(onProfileSave)} className="space-y-5">
@@ -148,7 +148,7 @@ export default function Profile() {
         </div>
 
         {/* Password form */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Change Password</h2>
           <Form {...passwordForm}>
             <form onSubmit={passwordForm.handleSubmit(onPasswordSave)} className="space-y-5">

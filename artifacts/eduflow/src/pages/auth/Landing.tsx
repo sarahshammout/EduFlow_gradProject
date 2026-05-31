@@ -71,7 +71,7 @@ export default function Landing() {
             <button
               data-testid="button-cta-login"
               onClick={() => setLocation("/login")}
-              className="px-8 py-3.5 bg-white text-secondary font-semibold rounded-xl border border-border hover:bg-muted transition-colors text-lg"
+              className="px-8 py-3.5 bg-card text-secondary font-semibold rounded-xl border border-border hover:bg-muted transition-colors text-lg"
             >
               Sign In
             </button>
@@ -140,7 +140,7 @@ export default function Landing() {
               desc: "Earn badges and track achievements to stay motivated throughout your studies.",
             },
           ].map((feat) => (
-            <div key={feat.title} className="bg-white rounded-2xl p-6 border border-border hover:shadow-md transition-shadow">
+            <div key={feat.title} className="bg-card rounded-2xl p-6 border border-border hover:shadow-md transition-shadow">
               <div className="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center mb-4">
                 {feat.icon}
               </div>
@@ -164,7 +164,7 @@ export default function Landing() {
               { role: "Supervisor", color: "bg-accent", desc: "Review submissions, provide feedback, monitor progress" },
               { role: "Administrator", color: "bg-secondary/80", desc: "Manage users, roles, and system configuration" },
             ].map((item) => (
-              <div key={item.role} className="bg-white rounded-2xl overflow-hidden border border-border">
+              <div key={item.role} className="bg-card rounded-2xl overflow-hidden border border-border">
                 <div className={`${item.color} h-2`} />
                 <div className="p-5">
                   <h3 className="font-bold text-secondary mb-2">{item.role}</h3>

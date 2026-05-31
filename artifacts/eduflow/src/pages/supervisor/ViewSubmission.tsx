@@ -64,7 +64,7 @@ export default function ViewSubmission() {
 
         {/* File preview */}
         {latestPhase?.submission && (
-          <div className="bg-white border border-border rounded-xl p-6">
+          <div className="bg-card border border-border rounded-xl p-6">
             <h2 className="font-semibold text-secondary mb-4">Submitted File</h2>
             <div className="flex items-center gap-4 p-4 bg-muted rounded-xl mb-4">
               <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center">
@@ -98,7 +98,7 @@ export default function ViewSubmission() {
         )}
 
         {/* Feedback form */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Provide Feedback</h2>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">

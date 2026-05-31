@@ -42,7 +42,7 @@ export default function SupervisorProfile() {
           <p className="text-muted-foreground text-sm mt-1">Manage your supervisor account</p>
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-8 flex items-center gap-6">
+        <div className="bg-card border border-border rounded-xl p-8 flex items-center gap-6">
           <div className="relative">
             <div className="w-20 h-20 rounded-full bg-secondary flex items-center justify-center text-white text-2xl font-bold">
               {currentUser?.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
@@ -60,7 +60,7 @@ export default function SupervisorProfile() {
           </div>
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-5">Academic Information</h2>
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">

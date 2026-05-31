@@ -28,7 +28,7 @@ export default function SearchStudent() {
           <p className="text-muted-foreground text-sm mt-1">Find any student by username or name</p>
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <label className="block text-sm font-medium text-foreground mb-2">Search by Username or Name</label>
           <div className="flex gap-3">
             <div className="relative flex-1">
@@ -58,7 +58,7 @@ export default function SearchStudent() {
           results.length === 0 ? (
             <div
               data-testid="alert-no-user-found"
-              className="bg-white border border-border rounded-xl p-10 text-center"
+              className="bg-card border border-border rounded-xl p-10 text-center"
             >
               <div className="w-14 h-14 bg-destructive/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <AlertCircle className="w-7 h-7 text-destructive" />
@@ -76,7 +76,7 @@ export default function SearchStudent() {
                   key={s.id}
                   data-testid={`search-result-${s.id}`}
                   onClick={() => setLocation(`/supervisor/students/${s.id}`)}
-                  className="w-full bg-white border border-border rounded-xl px-6 py-4 flex items-center gap-4 hover:shadow-sm transition-all text-left"
+                  className="w-full bg-card border border-border rounded-xl px-6 py-4 flex items-center gap-4 hover:shadow-sm transition-all text-left"
                 >
                   <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white text-sm font-bold">
                     {s.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
@@ -100,7 +100,7 @@ export default function SearchStudent() {
         )}
 
         {!searched && (
-          <div className="bg-white border border-border rounded-xl p-10 text-center">
+          <div className="bg-card border border-border rounded-xl p-10 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <User className="w-7 h-7 text-muted-foreground" />
             </div>

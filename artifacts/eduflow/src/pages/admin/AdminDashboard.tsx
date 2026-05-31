@@ -38,7 +38,7 @@ export default function AdminDashboard() {
               key={s.label}
               data-testid={`admin-stat-${s.label.toLowerCase().replace(/\s+/g, "-")}`}
               onClick={s.action}
-              className="bg-white border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
+              className="bg-card border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
             >
               <div className={`w-10 h-10 ${s.bg} rounded-lg flex items-center justify-center ${s.color} mb-3`}>
                 {s.icon}
@@ -51,7 +51,7 @@ export default function AdminDashboard() {
 
         <div className="grid grid-cols-2 gap-6">
           {/* Role breakdown */}
-          <div className="bg-white border border-border rounded-xl p-6">
+          <div className="bg-card border border-border rounded-xl p-6">
             <h2 className="font-semibold text-secondary mb-5">Users by Role</h2>
             <div className="space-y-4">
               {[
@@ -81,7 +81,7 @@ export default function AdminDashboard() {
 
           {/* Quick actions */}
           <div className="space-y-4">
-            <div className="bg-white border border-border rounded-xl p-6">
+            <div className="bg-card border border-border rounded-xl p-6">
               <h2 className="font-semibold text-secondary mb-4">Quick Actions</h2>
               <div className="space-y-2">
                 {[
@@ -101,7 +101,7 @@ export default function AdminDashboard() {
               </div>
             </div>
 
-            <div className="bg-white border border-border rounded-xl p-6">
+            <div className="bg-card border border-border rounded-xl p-6">
               <h2 className="font-semibold text-secondary mb-3 flex items-center gap-2">
                 <Activity className="w-4 h-4 text-accent" />
                 System Status
@@ -126,7 +126,7 @@ export default function AdminDashboard() {
         </div>
 
         {/* Recent users */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <div className="flex items-center justify-between mb-4">
             <h2 className="font-semibold text-secondary">Recent Users</h2>
             <button

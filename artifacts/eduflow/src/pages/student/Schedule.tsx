@@ -42,7 +42,7 @@ export default function Schedule() {
             <h1 className="text-2xl font-bold text-secondary">Schedule</h1>
             <p className="text-muted-foreground text-sm mt-1">Weekly view of your tasks and deadlines</p>
           </div>
-          <div className="flex items-center gap-3 bg-white border border-border rounded-xl px-4 py-2">
+          <div className="flex items-center gap-3 bg-card border border-border rounded-xl px-4 py-2">
             <button
               data-testid="button-prev-week"
               onClick={() => setWeekOffset((o) => o - 1)}
@@ -70,7 +70,7 @@ export default function Schedule() {
           </div>
         </div>
 
-        <div className="bg-white border border-border rounded-xl overflow-hidden">
+        <div className="bg-card border border-border rounded-xl overflow-hidden">
           {/* Day headers */}
           <div className="grid grid-cols-8 border-b border-border">
             <div className="p-3 border-r border-border" />

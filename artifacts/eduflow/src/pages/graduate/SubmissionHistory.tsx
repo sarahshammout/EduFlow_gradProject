@@ -24,7 +24,7 @@ export default function SubmissionHistory() {
         </div>
 
         {submissions.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <FileText className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -34,7 +34,7 @@ export default function SubmissionHistory() {
             </p>
           </div>
         ) : (
-          <div className="bg-white border border-border rounded-xl divide-y divide-border">
+          <div className="bg-card border border-border rounded-xl divide-y divide-border">
             {submissions.map((phase, i) => (
               <button
                 key={phase.id}

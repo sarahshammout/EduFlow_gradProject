@@ -36,7 +36,7 @@ export default function SupervisorDashboard() {
               key={s.label}
               data-testid={`stat-${s.label.toLowerCase().replace(/\s+/g, "-")}`}
               onClick={s.action}
-              className="bg-white border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
+              className="bg-card border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
             >
               <div className={`w-10 h-10 ${s.bg} rounded-lg flex items-center justify-center ${s.color} mb-3`}>
                 {s.icon}
@@ -49,7 +49,7 @@ export default function SupervisorDashboard() {
 
         <div className="grid grid-cols-2 gap-6">
           {/* Recent activity */}
-          <div className="bg-white border border-border rounded-xl p-6">
+          <div className="bg-card border border-border rounded-xl p-6">
             <h2 className="font-semibold text-secondary mb-4">Recent Student Activity</h2>
             <div className="space-y-4">
               {recentActivity.map((a, i) => (
@@ -74,7 +74,7 @@ export default function SupervisorDashboard() {
 
           {/* Quick actions + student list preview */}
           <div className="space-y-4">
-            <div className="bg-white border border-border rounded-xl p-6">
+            <div className="bg-card border border-border rounded-xl p-6">
               <h2 className="font-semibold text-secondary mb-4">Quick Actions</h2>
               <div className="space-y-2">
                 {[
@@ -95,7 +95,7 @@ export default function SupervisorDashboard() {
               </div>
             </div>
 
-            <div className="bg-white border border-border rounded-xl p-6">
+            <div className="bg-card border border-border rounded-xl p-6">
               <h2 className="font-semibold text-secondary mb-3">Student Status Overview</h2>
               <div className="space-y-2">
                 {STUDENTS.filter((s) => s.role === "graduate").map((s) => (

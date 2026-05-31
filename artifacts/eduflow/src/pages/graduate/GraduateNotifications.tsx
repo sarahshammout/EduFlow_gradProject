@@ -28,7 +28,7 @@ export default function GraduateNotifications() {
         </div>
 
         {feedbackNotifications.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <Bell className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -44,7 +44,7 @@ export default function GraduateNotifications() {
                 key={n.phaseId}
                 data-testid={`feedback-notification-${n.phaseId}`}
                 onClick={() => setLocation(`/graduate/project/phase/${n.phaseId}`)}
-                className="w-full bg-white border border-border rounded-xl p-6 hover:shadow-md transition-all text-left border-l-4 border-l-accent"
+                className="w-full bg-card border border-border rounded-xl p-6 hover:shadow-md transition-all text-left border-l-4 border-l-accent"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center flex-shrink-0">

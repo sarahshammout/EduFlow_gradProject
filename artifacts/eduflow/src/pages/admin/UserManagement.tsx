@@ -67,7 +67,7 @@ export default function UserManagement() {
         </div>
 
         {/* Filters */}
-        <div className="bg-white border border-border rounded-xl p-4 flex gap-3 items-center">
+        <div className="bg-card border border-border rounded-xl p-4 flex gap-3 items-center">
           <div className="relative flex-1">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <input
@@ -83,7 +83,7 @@ export default function UserManagement() {
             data-testid="select-filter-role"
             value={filterRole}
             onChange={(e) => setFilterRole(e.target.value)}
-            className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+            className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-card"
           >
             <option value="all">All Roles</option>
             <option value="student">Students</option>
@@ -94,7 +94,7 @@ export default function UserManagement() {
         </div>
 
         {/* User table */}
-        <div className="bg-white border border-border rounded-xl overflow-hidden">
+        <div className="bg-card border border-border rounded-xl overflow-hidden">
           <table className="w-full">
             <thead className="bg-muted/50 border-b border-border">
               <tr>

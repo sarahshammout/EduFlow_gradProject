@@ -46,7 +46,7 @@ export default function StudentDashboard() {
               Here's your academic overview for today
             </p>
           </div>
-          <div className="text-sm text-muted-foreground bg-white border border-border px-4 py-2 rounded-lg">
+          <div className="text-sm text-muted-foreground bg-card border border-border px-4 py-2 rounded-lg">
             {new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}
           </div>
         </div>
@@ -95,7 +95,7 @@ export default function StudentDashboard() {
               key={stat.label}
               data-testid={`card-stat-${stat.label.toLowerCase().replace(/\s+/g, "-")}`}
               onClick={stat.action}
-              className="bg-white border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
+              className="bg-card border border-border rounded-xl p-5 text-left hover:shadow-md transition-all"
             >
               <div className={`w-10 h-10 ${stat.bg} rounded-lg flex items-center justify-center ${stat.color} mb-3`}>
                 {stat.icon}
@@ -109,7 +109,7 @@ export default function StudentDashboard() {
 
         <div className="grid grid-cols-3 gap-6">
           {/* Upcoming deadlines */}
-          <div className="col-span-2 bg-white border border-border rounded-xl p-6">
+          <div className="col-span-2 bg-card border border-border rounded-xl p-6">
             <div className="flex items-center justify-between mb-4">
               <h2 className="font-semibold text-secondary">Upcoming Deadlines</h2>
               <button
@@ -160,7 +160,7 @@ export default function StudentDashboard() {
 
           {/* Progress ring + AI tip */}
           <div className="space-y-4">
-            <div className="bg-white border border-border rounded-xl p-6">
+            <div className="bg-card border border-border rounded-xl p-6">
               <h2 className="font-semibold text-secondary mb-4">Overall Progress</h2>
               <div className="flex items-center gap-4">
                 <div className="relative">
@@ -190,7 +190,7 @@ export default function StudentDashboard() {
 
             <div className="bg-gradient-to-br from-primary to-accent text-white rounded-xl p-5">
               <div className="flex items-start gap-3">
-                <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                <div className="w-8 h-8 bg-card/20 rounded-lg flex items-center justify-center flex-shrink-0">
                   <Brain className="w-4 h-4" />
                 </div>
                 <div>
@@ -201,7 +201,7 @@ export default function StudentDashboard() {
               <button
                 data-testid="button-open-ai"
                 onClick={() => setLocation("/student/ai")}
-                className="mt-4 w-full py-1.5 bg-white/20 hover:bg-white/30 rounded-lg text-xs font-medium transition-colors"
+                className="mt-4 w-full py-1.5 bg-card/20 hover:bg-card/30 rounded-lg text-xs font-medium transition-colors"
               >
                 Open AI Assistant
               </button>
@@ -210,7 +210,7 @@ export default function StudentDashboard() {
         </div>
 
         {/* Study trend */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <TrendingUp className="w-5 h-5 text-accent" />

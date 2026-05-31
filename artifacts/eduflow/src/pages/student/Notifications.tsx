@@ -51,7 +51,7 @@ export default function Notifications() {
               className={`px-4 py-1.5 text-sm font-medium rounded-full transition-colors ${
                 filter === f
                   ? "bg-accent text-white"
-                  : "bg-white border border-border text-muted-foreground hover:border-accent hover:text-accent"
+                  : "bg-card border border-border text-muted-foreground hover:border-accent hover:text-accent"
               }`}
             >
               {f === "all" ? "All" : `Unread (${unreadCount})`}
@@ -60,7 +60,7 @@ export default function Notifications() {
         </div>
 
         {filtered.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <Bell className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -76,7 +76,7 @@ export default function Notifications() {
                   key={n.id}
                   data-testid={`notification-${n.id}`}
                   onClick={() => markRead(n.id)}
-                  className={`bg-white border border-border rounded-xl p-5 flex items-start gap-4 cursor-pointer hover:shadow-sm transition-all ${
+                  className={`bg-card border border-border rounded-xl p-5 flex items-start gap-4 cursor-pointer hover:shadow-sm transition-all ${
                     !n.read ? "border-l-4 border-l-accent" : ""
                   }`}
                 >

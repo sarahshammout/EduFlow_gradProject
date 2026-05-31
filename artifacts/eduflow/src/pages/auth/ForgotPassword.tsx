@@ -61,7 +61,7 @@ export default function ForgotPassword() {
                       type="email"
                       data-testid="input-email"
                       placeholder="you@university.edu"
-                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white placeholder:text-muted-foreground"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-background placeholder:text-muted-foreground"
                     />
                   </FormControl>
                   <FormMessage className="text-destructive text-xs" />

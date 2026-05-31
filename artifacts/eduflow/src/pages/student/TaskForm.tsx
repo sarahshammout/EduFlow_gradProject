@@ -80,7 +80,7 @@ export default function TaskForm({ mode }: TaskFormProps) {
           </p>
         </div>
 
-        <div className="bg-white border border-border rounded-xl p-8">
+        <div className="bg-card border border-border rounded-xl p-8">
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <FormField
@@ -113,7 +113,7 @@ export default function TaskForm({ mode }: TaskFormProps) {
                       <select
                         {...field}
                         data-testid="select-course"
-                        className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+                        className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-card"
                       >
                         <option value="">Select a course</option>
                         {COURSES.map((c) => (
@@ -138,7 +138,7 @@ export default function TaskForm({ mode }: TaskFormProps) {
                         type="date"
                         data-testid="input-deadline"
                         min={new Date().toISOString().split("T")[0]}
-                        className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+                        className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-card"
                       />
                     </FormControl>
                     <FormMessage className="text-destructive text-xs" />
@@ -157,7 +157,7 @@ export default function TaskForm({ mode }: TaskFormProps) {
                         <select
                           {...field}
                           data-testid="select-priority"
-                          className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+                          className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-card"
                         >
                           <option value="low">Low</option>
                           <option value="medium">Medium</option>
@@ -179,7 +179,7 @@ export default function TaskForm({ mode }: TaskFormProps) {
                           <select
                             {...field}
                             data-testid="select-status"
-                            className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+                            className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-card"
                           >
                             <option value="pending">Pending</option>
                             <option value="in-progress">In Progress</option>

@@ -71,7 +71,7 @@ export default function Register() {
                       type="text"
                       data-testid="input-name"
                       placeholder="Sarah Ahmed"
-                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white placeholder:text-muted-foreground"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-background placeholder:text-muted-foreground"
                     />
                   </FormControl>
                   <FormMessage className="text-destructive text-xs" />
@@ -91,7 +91,7 @@ export default function Register() {
                       type="email"
                       data-testid="input-email"
                       placeholder="you@university.edu"
-                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white placeholder:text-muted-foreground"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-background placeholder:text-muted-foreground"
                     />
                   </FormControl>
                   <FormMessage className="text-destructive text-xs" />
@@ -112,7 +112,7 @@ export default function Register() {
                         type={showPassword ? "text" : "password"}
                         data-testid="input-password"
                         placeholder="At least 6 characters"
-                        className="w-full px-4 py-2.5 pr-10 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-white placeholder:text-muted-foreground"
+                        className="w-full px-4 py-2.5 pr-10 border border-border rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-ring bg-background placeholder:text-muted-foreground"
                       />
                       <button
                         type="button"

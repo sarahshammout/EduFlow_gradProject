@@ -97,7 +97,7 @@ export default function AIAssistant() {
         </div>
 
         {/* Chat area */}
-        <div className="flex-1 bg-white border border-border rounded-xl flex flex-col overflow-hidden">
+        <div className="flex-1 bg-card border border-border rounded-xl flex flex-col overflow-hidden">
           <div className="flex-1 overflow-y-auto p-6 space-y-4">
             {messages.map((m) => (
               <div key={m.id} className={`flex items-start gap-3 ${m.role === "user" ? "flex-row-reverse" : ""}`}>

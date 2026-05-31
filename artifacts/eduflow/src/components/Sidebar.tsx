@@ -107,7 +107,7 @@ export default function Sidebar({ role }: SidebarProps) {
                 className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${
                   isActive(item.path)
                     ? "bg-accent text-white"
-                    : "text-white/70 hover:text-white hover:bg-white/10"
+                    : "text-white/70 hover:text-white hover:bg-card/10"
                 }`}
               >
                 {item.icon}

@@ -25,7 +25,7 @@ export default function SupervisorNotifications() {
         </div>
 
         {SV_NOTIFICATIONS.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <Bell className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -40,7 +40,7 @@ export default function SupervisorNotifications() {
                   key={n.id}
                   data-testid={`sv-notification-${n.id}`}
                   onClick={() => setLocation(`/supervisor/submissions/${n.studentId}`)}
-                  className={`w-full bg-white border border-border rounded-xl p-5 flex items-start gap-4 hover:shadow-sm transition-all text-left ${
+                  className={`w-full bg-card border border-border rounded-xl p-5 flex items-start gap-4 hover:shadow-sm transition-all text-left ${
                     !n.read ? "border-l-4 border-l-accent" : ""
                   }`}
                 >

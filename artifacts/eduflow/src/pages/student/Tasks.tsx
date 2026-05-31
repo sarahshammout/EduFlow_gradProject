@@ -68,7 +68,7 @@ export default function Tasks() {
         </div>
 
         {/* Filters */}
-        <div className="bg-white border border-border rounded-xl p-4 flex flex-wrap gap-3 items-center">
+        <div className="bg-card border border-border rounded-xl p-4 flex flex-wrap gap-3 items-center">
           <div className="relative flex-1 min-w-48">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <input
@@ -86,7 +86,7 @@ export default function Tasks() {
               data-testid="select-filter-course"
               value={filterCourse}
               onChange={(e) => setFilterCourse(e.target.value)}
-              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-card"
             >
               <option value="all">All Courses</option>
               {COURSES.map((c) => <option key={c} value={c}>{c}</option>)}
@@ -95,7 +95,7 @@ export default function Tasks() {
               data-testid="select-filter-status"
               value={filterStatus}
               onChange={(e) => setFilterStatus(e.target.value)}
-              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-card"
             >
               <option value="all">All Status</option>
               <option value="pending">Pending</option>
@@ -106,7 +106,7 @@ export default function Tasks() {
               data-testid="select-sort"
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-white"
+              className="text-sm border border-border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-ring bg-card"
             >
               <option value="deadline">Sort: Deadline</option>
               <option value="priority">Sort: Priority</option>
@@ -117,7 +117,7 @@ export default function Tasks() {
 
         {/* Task list */}
         {filtered.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <Filter className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -130,7 +130,7 @@ export default function Tasks() {
               <div
                 key={task.id}
                 data-testid={`task-row-${task.id}`}
-                className="bg-white border border-border rounded-xl px-5 py-4 flex items-center gap-4 hover:shadow-sm transition-all"
+                className="bg-card border border-border rounded-xl px-5 py-4 flex items-center gap-4 hover:shadow-sm transition-all"
               >
                 <div className={`w-2.5 h-2.5 rounded-full flex-shrink-0 ${
                   task.priority === "high" ? "bg-destructive" :

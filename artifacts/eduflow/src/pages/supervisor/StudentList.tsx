@@ -31,7 +31,7 @@ export default function StudentList() {
         </div>
 
         {/* Search */}
-        <div className="bg-white border border-border rounded-xl p-4">
+        <div className="bg-card border border-border rounded-xl p-4">
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <input
@@ -46,7 +46,7 @@ export default function StudentList() {
         </div>
 
         {filtered.length === 0 ? (
-          <div className="bg-white border border-border rounded-xl p-16 text-center">
+          <div className="bg-card border border-border rounded-xl p-16 text-center">
             <div className="w-14 h-14 bg-muted rounded-full flex items-center justify-center mx-auto mb-4">
               <Users className="w-7 h-7 text-muted-foreground" />
             </div>
@@ -60,7 +60,7 @@ export default function StudentList() {
                 key={s.id}
                 data-testid={`student-row-${s.id}`}
                 onClick={() => setLocation(`/supervisor/students/${s.id}`)}
-                className="w-full bg-white border border-border rounded-xl px-6 py-4 flex items-center gap-4 hover:shadow-sm hover:border-accent/30 transition-all text-left"
+                className="w-full bg-card border border-border rounded-xl px-6 py-4 flex items-center gap-4 hover:shadow-sm hover:border-accent/30 transition-all text-left"
               >
                 <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-white text-sm font-bold flex-shrink-0">
                   {s.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}

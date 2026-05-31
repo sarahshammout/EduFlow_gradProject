@@ -62,7 +62,7 @@ export default function ProjectDashboard() {
     <AppLayout>
       <div className="max-w-7xl mx-auto space-y-6">
         {/* Header */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <div className="flex items-start justify-between gap-6">
             <div className="flex items-center gap-6">
               <ProgressRing percent={overallPct} />
@@ -85,7 +85,7 @@ export default function ProjectDashboard() {
         </div>
 
         {/* Gantt Chart */}
-        <div className="bg-white border border-border rounded-xl p-6 overflow-x-auto">
+        <div className="bg-card border border-border rounded-xl p-6 overflow-x-auto">
           <h2 className="font-semibold text-secondary mb-5">Project Timeline</h2>
           <div style={{ minWidth: "700px" }}>
             {/* Week header */}
@@ -190,7 +190,7 @@ export default function ProjectDashboard() {
             { label: "Upcoming", count: upcomingCount, color: "border-l-secondary/40", text: "text-secondary", bg: "bg-secondary/5" },
             { label: "Blocked", count: blockedCount, color: "border-l-destructive", text: "text-destructive", bg: "bg-destructive/5" },
           ].map((s) => (
-            <div key={s.label} className={`bg-white border border-border border-l-4 ${s.color} rounded-xl p-5`}>
+            <div key={s.label} className={`bg-card border border-border border-l-4 ${s.color} rounded-xl p-5`}>
               <p className={`text-3xl font-bold ${s.text}`}>{s.count}</p>
               <p className="text-sm text-muted-foreground mt-1">{s.label} Phases</p>
             </div>
@@ -198,7 +198,7 @@ export default function ProjectDashboard() {
         </div>
 
         {/* Phase grid quick nav */}
-        <div className="bg-white border border-border rounded-xl p-6">
+        <div className="bg-card border border-border rounded-xl p-6">
           <h2 className="font-semibold text-secondary mb-4">Phase Overview — Click to view details</h2>
           <div className="grid grid-cols-4 gap-3">
             {GANTT_PHASES.map((phase) => {
