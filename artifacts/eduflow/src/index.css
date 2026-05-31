@@ -166,64 +166,79 @@
 }
 
 .dark {
-  --button-outline: rgba(255,255,255, .10);
-  --badge-outline: rgba(255,255,255, .05);
-  --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --button-outline: rgba(255,255,255, .12);
+  --badge-outline: rgba(255,255,255, .07);
+  --opaque-button-border-intensity: 10;
+  --elevate-1: rgba(255,255,255, .05);
+  --elevate-2: rgba(255,255,255, .10);
 
-  --background: 224 30% 7%;
-  --foreground: 214 32% 91%;
-  --border: 220 22% 15%;
-  --input: 220 22% 18%;
-  --ring: 243 38% 48%;
+  /* Deep navy-slate base — warmer than pure black */
+  --background: 222 38% 7%;
+  /* Crisp off-white text with a cool tint */
+  --foreground: 210 45% 97%;
+  /* Visible but subtle borders */
+  --border: 220 30% 20%;
+  /* Input fields slightly lifted */
+  --input: 220 30% 23%;
+  /* Bright indigo ring for focus */
+  --ring: 238 70% 62%;
 
-  --card: 224 30% 10%;
-  --card-foreground: 214 32% 91%;
-  --card-border: 220 22% 15%;
+  /* Cards — clearly elevated above background */
+  --card: 222 36% 11%;
+  --card-foreground: 210 45% 97%;
+  --card-border: 220 30% 20%;
 
-  --sidebar: 228 50% 12%;
-  --sidebar-foreground: 0 0% 100%;
-  --sidebar-border: 228 50% 9%;
-  --sidebar-primary: 243 38% 48%;
+  /* Sidebar — richest, deepest layer */
+  --sidebar: 228 60% 9%;
+  --sidebar-foreground: 210 30% 95%;
+  --sidebar-border: 228 55% 13%;
+  --sidebar-primary: 238 65% 62%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 243 38% 48%;
+  --sidebar-accent: 238 65% 62%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 243 38% 48%;
+  --sidebar-ring: 238 65% 62%;
 
-  --popover: 224 30% 10%;
-  --popover-foreground: 214 32% 91%;
-  --popover-border: 220 22% 15%;
+  /* Popover — same elevation as card */
+  --popover: 222 36% 11%;
+  --popover-foreground: 210 45% 97%;
+  --popover-border: 220 30% 20%;
 
-  --primary: 248 48% 44%;
+  /* Primary — luminous indigo, pops on dark */
+  --primary: 238 65% 62%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 228 50% 34%;
+  /* Secondary — bright steel-blue */
+  --secondary: 225 55% 42%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 220 22% 13%;
-  --muted-foreground: 215 18% 55%;
+  /* Muted — subtle but distinct from card */
+  --muted: 220 28% 15%;
+  --muted-foreground: 215 22% 64%;
 
-  --accent: 243 38% 48%;
+  /* Accent — vivid indigo-blue */
+  --accent: 238 65% 62%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 72% 51%;
+  /* Destructive — slightly softer on dark */
+  --destructive: 4 80% 58%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 228 50% 45%;
-  --chart-2: 248 48% 55%;
-  --chart-3: 243 38% 58%;
-  --chart-4: 142 60% 42%;
-  --chart-5: 38 85% 48%;
+  /* Charts — vibrant for dark backgrounds */
+  --chart-1: 225 65% 55%;
+  --chart-2: 238 65% 65%;
+  --chart-3: 197 75% 52%;
+  --chart-4: 148 60% 48%;
+  --chart-5: 36 90% 55%;
 
-  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.20);
-  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.24);
-  --shadow-sm: 0px 1px 3px 0px rgba(0, 0, 0, 0.28), 0px 1px 2px -1px rgba(0, 0, 0, 0.16);
-  --shadow: 0px 2px 6px 0px rgba(0, 0, 0, 0.28), 0px 1px 2px -1px rgba(0, 0, 0, 0.16);
-  --shadow-md: 0px 4px 12px 0px rgba(0, 0, 0, 0.28), 0px 2px 4px -2px rgba(0, 0, 0, 0.16);
-  --shadow-lg: 0px 8px 24px 0px rgba(0, 0, 0, 0.30), 0px 4px 6px -4px rgba(0, 0, 0, 0.16);
-  --shadow-xl: 0px 16px 40px 0px rgba(0, 0, 0, 0.32), 0px 8px 10px -8px rgba(0, 0, 0, 0.16);
-  --shadow-2xl: 0px 24px 64px 0px rgba(0, 0, 0, 0.36);
+  /* Deeper shadows for dark mode depth */
+  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.40);
+  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.44);
+  --shadow-sm: 0px 1px 4px 0px rgba(0, 0, 0, 0.48), 0px 1px 2px -1px rgba(0, 0, 0, 0.32);
+  --shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.48), 0px 1px 2px -1px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0px 4px 16px 0px rgba(0, 0, 0, 0.50), 0px 2px 4px -2px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0px 8px 28px 0px rgba(0, 0, 0, 0.52), 0px 4px 6px -4px rgba(0, 0, 0, 0.32);
+  --shadow-xl: 0px 16px 48px 0px rgba(0, 0, 0, 0.56), 0px 8px 10px -8px rgba(0, 0, 0, 0.32);
+  --shadow-2xl: 0px 24px 72px 0px rgba(0, 0, 0, 0.64);
 }
 
 @layer base {
