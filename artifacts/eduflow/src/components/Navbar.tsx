@@ -50,17 +50,19 @@ export default function Navbar() {
       <div className="flex-1" />
 
       {/* Center search */}
-      <div className="w-full max-w-sm">
-        <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
-          <input
-            type="search"
-            placeholder="Search tasks, courses, students..."
-            value={searchValue}
-            onChange={(e) => setSearchValue(e.target.value)}
-            data-testid="input-search"
-            className="w-full pl-9 pr-4 py-2 text-sm bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-ring placeholder:text-muted-foreground"
-          />
+      <div className="flex-1 flex justify-center">
+        <div className="w-full max-w-sm">
+          <div className="relative">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+            <input
+              type="search"
+              placeholder="Search tasks, courses, students..."
+              value={searchValue}
+              onChange={(e) => setSearchValue(e.target.value)}
+              data-testid="input-search"
+              className="w-full pl-9 pr-4 py-2 text-sm bg-background border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-ring placeholder:text-muted-foreground"
+            />
+          </div>
         </div>
       </div>
 
