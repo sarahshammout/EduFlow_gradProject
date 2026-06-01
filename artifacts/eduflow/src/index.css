@@ -67,7 +67,7 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* LIGHT MODE — matched to academi-canvas-flow reference */
+/* LIGHT MODE — Figma EduFlow palette */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
@@ -75,60 +75,60 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .07);
 
-  /* Background: near-white with cool blue tint */
-  --background: 250 15% 98%;
-  /* Foreground: very dark navy */
-  --foreground: 243 32% 13%;
-  /* Border: subtle light */
-  --border: 250 12% 88%;
+  /* Background: soft blue-white */
+  --background: 224 20% 97%;
+  /* Foreground: deep navy */
+  --foreground: 226 55% 10%;
+  /* Border: subtle cool grey */
+  --border: 224 18% 88%;
   /* Input border */
-  --input: 250 12% 82%;
-  /* Ring: indigo */
-  --ring: 248 50% 42%;
+  --input: 224 18% 82%;
+  /* Ring: Figma blue */
+  --ring: 221 83% 53%;
 
   /* Card: pure white */
   --card: 0 0% 100%;
-  --card-foreground: 243 32% 13%;
-  --card-border: 250 12% 88%;
+  --card-foreground: 226 55% 10%;
+  --card-border: 224 18% 88%;
 
-  /* Sidebar: very dark navy */
-  --sidebar: 245 40% 11%;
-  --sidebar-foreground: 250 15% 94%;
-  --sidebar-border: 245 40% 15%;
-  --sidebar-primary: 248 50% 42%;
+  /* Sidebar: Figma very dark navy */
+  --sidebar: 226 58% 8%;
+  --sidebar-foreground: 210 30% 95%;
+  --sidebar-border: 226 52% 13%;
+  --sidebar-primary: 221 83% 55%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 245 42% 17%;
-  --sidebar-accent-foreground: 250 15% 94%;
-  --sidebar-ring: 248 50% 42%;
+  --sidebar-accent: 226 52% 16%;
+  --sidebar-accent-foreground: 210 30% 95%;
+  --sidebar-ring: 221 83% 55%;
 
   /* Popover */
   --popover: 0 0% 100%;
-  --popover-foreground: 243 32% 13%;
-  --popover-border: 250 12% 88%;
+  --popover-foreground: 226 55% 10%;
+  --popover-border: 224 18% 88%;
 
-  /* Primary: dark navy/indigo */
-  --primary: 246 45% 17%;
+  /* Primary: Figma vivid blue */
+  --primary: 221 83% 53%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: same dark navy for heading text compat */
-  --secondary: 246 45% 17%;
+  /* Secondary: deep navy (for heading text compat) */
+  --secondary: 226 55% 13%;
   --secondary-foreground: 0 0% 100%;
 
   /* Muted */
-  --muted: 250 12% 95%;
-  --muted-foreground: 245 10% 42%;
+  --muted: 224 15% 94%;
+  --muted-foreground: 224 15% 45%;
 
-  /* Accent: medium indigo */
-  --accent: 248 50% 42%;
+  /* Accent: same Figma vivid blue */
+  --accent: 221 83% 53%;
   --accent-foreground: 0 0% 100%;
 
   /* Destructive */
   --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 246 45% 30%;
-  --chart-2: 248 50% 42%;
-  --chart-3: 220 60% 50%;
+  --chart-1: 226 58% 28%;
+  --chart-2: 221 83% 53%;
+  --chart-3: 192 58% 35%;
   --chart-4: 142 60% 38%;
   --chart-5: 38 85% 45%;
 
@@ -169,76 +169,75 @@
   --button-outline: rgba(255,255,255, .12);
   --badge-outline: rgba(255,255,255, .07);
   --opaque-button-border-intensity: 10;
-  --elevate-1: rgba(255,255,255, .05);
-  --elevate-2: rgba(255,255,255, .10);
+  --elevate-1: rgba(255,255,255, .04);
+  --elevate-2: rgba(255,255,255, .08);
 
-  /* Deep navy-slate base — warmer than pure black */
-  --background: 222 38% 7%;
-  /* Crisp off-white text with a cool tint */
-  --foreground: 210 45% 97%;
-  /* Visible but subtle borders */
-  --border: 220 30% 20%;
+  /* Figma: very dark navy background */
+  --background: 226 55% 7%;
+  /* White text */
+  --foreground: 0 0% 100%;
+  /* Figma card border */
+  --border: 226 45% 18%;
   /* Input fields slightly lifted */
-  --input: 220 30% 23%;
-  /* Bright indigo ring for focus */
-  --ring: 238 70% 62%;
+  --input: 226 45% 20%;
+  /* Figma vivid blue ring */
+  --ring: 221 83% 55%;
 
-  /* Cards — clearly elevated above background */
-  --card: 222 36% 11%;
-  --card-foreground: 210 45% 97%;
-  --card-border: 220 30% 20%;
+  /* Figma: elevated dark card */
+  --card: 226 50% 12%;
+  --card-foreground: 0 0% 100%;
+  --card-border: 226 45% 18%;
 
-  /* Sidebar — richest, deepest layer */
-  --sidebar: 228 60% 9%;
+  /* Sidebar — deepest layer (Figma left panel dark) */
+  --sidebar: 226 58% 6%;
   --sidebar-foreground: 210 30% 95%;
-  --sidebar-border: 228 55% 13%;
-  --sidebar-primary: 238 65% 62%;
+  --sidebar-border: 226 52% 12%;
+  --sidebar-primary: 221 83% 55%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 238 65% 62%;
-  --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 238 65% 62%;
+  --sidebar-accent: 226 52% 16%;
+  --sidebar-accent-foreground: 210 30% 95%;
+  --sidebar-ring: 221 83% 55%;
 
-  /* Popover — same elevation as card */
-  --popover: 222 36% 11%;
-  --popover-foreground: 210 45% 97%;
-  --popover-border: 220 30% 20%;
+  /* Popover */
+  --popover: 226 50% 12%;
+  --popover-foreground: 0 0% 100%;
+  --popover-border: 226 45% 18%;
 
-  /* Primary — luminous indigo, pops on dark */
-  --primary: 238 65% 65%;
+  /* Primary — Figma vivid blue */
+  --primary: 221 83% 55%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary — light steel-blue so text-secondary headings are readable on dark bg */
-  --secondary: 216 38% 82%;
-  --secondary-foreground: 222 38% 10%;
+  /* Secondary — bright for heading text readability on dark bg */
+  --secondary: 220 35% 82%;
+  --secondary-foreground: 226 55% 8%;
 
-  /* Muted — subtle but distinct from card */
-  --muted: 220 28% 15%;
-  --muted-foreground: 215 22% 72%;
+  /* Muted */
+  --muted: 226 45% 15%;
+  --muted-foreground: 225 25% 62%;
 
-  /* Accent — vivid indigo-blue */
-  --accent: 238 65% 62%;
+  /* Accent — same Figma vivid blue */
+  --accent: 221 83% 55%;
   --accent-foreground: 0 0% 100%;
 
-  /* Destructive — slightly softer on dark */
+  /* Destructive */
   --destructive: 4 80% 58%;
   --destructive-foreground: 0 0% 100%;
 
-  /* Charts — vibrant for dark backgrounds */
-  --chart-1: 225 65% 55%;
-  --chart-2: 238 65% 65%;
+  /* Charts */
+  --chart-1: 221 83% 60%;
+  --chart-2: 192 72% 48%;
   --chart-3: 197 75% 52%;
   --chart-4: 148 60% 48%;
   --chart-5: 36 90% 55%;
 
-  /* Deeper shadows for dark mode depth */
-  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.40);
-  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.44);
-  --shadow-sm: 0px 1px 4px 0px rgba(0, 0, 0, 0.48), 0px 1px 2px -1px rgba(0, 0, 0, 0.32);
-  --shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.48), 0px 1px 2px -1px rgba(0, 0, 0, 0.32);
-  --shadow-md: 0px 4px 16px 0px rgba(0, 0, 0, 0.50), 0px 2px 4px -2px rgba(0, 0, 0, 0.32);
-  --shadow-lg: 0px 8px 28px 0px rgba(0, 0, 0, 0.52), 0px 4px 6px -4px rgba(0, 0, 0, 0.32);
-  --shadow-xl: 0px 16px 48px 0px rgba(0, 0, 0, 0.56), 0px 8px 10px -8px rgba(0, 0, 0, 0.32);
-  --shadow-2xl: 0px 24px 72px 0px rgba(0, 0, 0, 0.64);
+  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.50);
+  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.54);
+  --shadow-sm: 0px 1px 4px 0px rgba(0, 0, 0, 0.56), 0px 1px 2px -1px rgba(0, 0, 0, 0.40);
+  --shadow: 0px 2px 8px 0px rgba(0, 0, 0, 0.56), 0px 1px 2px -1px rgba(0, 0, 0, 0.40);
+  --shadow-md: 0px 4px 16px 0px rgba(0, 0, 0, 0.60), 0px 2px 4px -2px rgba(0, 0, 0, 0.40);
+  --shadow-lg: 0px 8px 28px 0px rgba(0, 0, 0, 0.64), 0px 4px 6px -4px rgba(0, 0, 0, 0.40);
+  --shadow-xl: 0px 16px 48px 0px rgba(0, 0, 0, 0.68), 0px 8px 10px -8px rgba(0, 0, 0, 0.40);
+  --shadow-2xl: 0px 24px 72px 0px rgba(0, 0, 0, 0.72);
 }
 
 @layer base {
