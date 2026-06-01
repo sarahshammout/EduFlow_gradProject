@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -67,72 +67,72 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* LIGHT MODE */
+/* LIGHT MODE — matched to academi-canvas-flow reference */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
   --opaque-button-border-intensity: -8;
   --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .08);
+  --elevate-2: rgba(0,0,0, .07);
 
-  /* Background: slightly darker cool-gray */
-  --background: 222 28% 93%;
-  /* Foreground */
-  --foreground: 222 47% 9%;
-  /* Border */
-  --border: 216 24% 84%;
+  /* Background: near-white with cool blue tint */
+  --background: 250 15% 98%;
+  /* Foreground: very dark navy */
+  --foreground: 243 32% 13%;
+  /* Border: subtle light */
+  --border: 250 12% 88%;
   /* Input border */
-  --input: 216 24% 78%;
+  --input: 250 12% 82%;
   /* Ring: indigo */
-  --ring: 243 38% 40%;
+  --ring: 248 50% 42%;
 
-  /* Card: near-white */
-  --card: 220 30% 98%;
-  --card-foreground: 222 47% 9%;
-  --card-border: 216 24% 84%;
+  /* Card: pure white */
+  --card: 0 0% 100%;
+  --card-foreground: 243 32% 13%;
+  --card-border: 250 12% 88%;
 
-  /* Sidebar: deep navy (darker, less purple) */
-  --sidebar: 228 55% 20%;
-  --sidebar-foreground: 0 0% 100%;
-  --sidebar-border: 228 55% 16%;
-  --sidebar-primary: 243 38% 40%;
+  /* Sidebar: very dark navy */
+  --sidebar: 245 40% 11%;
+  --sidebar-foreground: 250 15% 94%;
+  --sidebar-border: 245 40% 15%;
+  --sidebar-primary: 248 50% 42%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 243 38% 40%;
-  --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-ring: 243 38% 40%;
+  --sidebar-accent: 245 42% 17%;
+  --sidebar-accent-foreground: 250 15% 94%;
+  --sidebar-ring: 248 50% 42%;
 
   /* Popover */
-  --popover: 220 30% 98%;
-  --popover-foreground: 222 47% 9%;
-  --popover-border: 216 24% 84%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 243 32% 13%;
+  --popover-border: 250 12% 88%;
 
-  /* Primary: dark indigo (shifted from purple, darker) */
-  --primary: 248 52% 22%;
+  /* Primary: dark navy/indigo */
+  --primary: 246 45% 17%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: deep navy */
-  --secondary: 228 55% 20%;
+  /* Secondary: same dark navy for heading text compat */
+  --secondary: 246 45% 17%;
   --secondary-foreground: 0 0% 100%;
 
   /* Muted */
-  --muted: 220 18% 90%;
-  --muted-foreground: 215 14% 44%;
+  --muted: 250 12% 95%;
+  --muted-foreground: 245 10% 42%;
 
-  /* Accent: muted indigo (less purple, darker) */
-  --accent: 243 38% 40%;
+  /* Accent: medium indigo */
+  --accent: 248 50% 42%;
   --accent-foreground: 0 0% 100%;
 
   /* Destructive */
   --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 228 55% 20%;
-  --chart-2: 248 52% 22%;
-  --chart-3: 243 38% 40%;
+  --chart-1: 246 45% 30%;
+  --chart-2: 248 50% 42%;
+  --chart-3: 220 60% 50%;
   --chart-4: 142 60% 38%;
   --chart-5: 38 85% 45%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
   --app-font-mono: Menlo, monospace;
   --radius: .75rem;
