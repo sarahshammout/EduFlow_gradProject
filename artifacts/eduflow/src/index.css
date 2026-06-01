@@ -67,70 +67,87 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* LIGHT MODE — Figma EduFlow palette */
+/* ═══════════════════════════════════════════════════════════
+   LIGHT MODE — EduFlow Figma palette
+   Brand:   #3870F2 primary blue | #1AD1B5 teal accent
+   Dark bg: #0D1229 | #141A38
+   Text:    #1A1F38 body | #7582A6 muted
+   Surface: #F5F7FF bg | #FFFFFF card | #E0E5F5 border
+   Status:  #24BD7D ✓ | #FAB226 ⚠ | #F04545 ✗
+   Gamify:  #8C45F5 xp | #54268C banner
+═══════════════════════════════════════════════════════════ */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
   --opaque-button-border-intensity: -8;
-  --elevate-1: rgba(0,0,0, .03);
-  --elevate-2: rgba(0,0,0, .07);
+  --elevate-1: rgba(0,0,0, .025);
+  --elevate-2: rgba(0,0,0, .06);
 
-  /* Background: soft blue-white */
-  --background: 224 20% 97%;
-  /* Foreground: deep navy */
-  --foreground: 226 55% 10%;
-  /* Border: subtle cool grey */
-  --border: 224 18% 88%;
-  /* Input border */
-  --input: 224 18% 82%;
-  /* Ring: Figma blue */
-  --ring: 221 83% 53%;
+  /* #F5F7FF — global page background */
+  --background: 231 100% 98%;
+  /* #1A1F38 — main body text */
+  --foreground: 233 37% 16%;
+  /* #E0E5F5 — borders & dividers */
+  --border: 228 53% 92%;
+  /* input border slightly darker */
+  --input: 228 38% 85%;
+  /* #3870F2 — focus ring */
+  --ring: 222 88% 58%;
 
-  /* Card: pure white */
+  /* #FFFFFF — card surface */
   --card: 0 0% 100%;
-  --card-foreground: 226 55% 10%;
-  --card-border: 224 18% 88%;
+  --card-foreground: 233 37% 16%;
+  --card-border: 228 53% 92%;
 
-  /* Sidebar: Figma very dark navy */
-  --sidebar: 226 58% 8%;
-  --sidebar-foreground: 210 30% 95%;
-  --sidebar-border: 226 52% 13%;
-  --sidebar-primary: 221 83% 55%;
+  /* Sidebar: #0D1229 deep navy */
+  --sidebar: 229 52% 11%;
+  --sidebar-foreground: 224 100% 90%;
+  --sidebar-border: 233 47% 15%;
+  --sidebar-primary: 222 88% 58%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 226 52% 16%;
-  --sidebar-accent-foreground: 210 30% 95%;
-  --sidebar-ring: 221 83% 55%;
+  --sidebar-accent: 233 47% 18%;
+  --sidebar-accent-foreground: 224 100% 90%;
+  --sidebar-ring: 222 88% 58%;
 
   /* Popover */
   --popover: 0 0% 100%;
-  --popover-foreground: 226 55% 10%;
-  --popover-border: 224 18% 88%;
+  --popover-foreground: 233 37% 16%;
+  --popover-border: 228 53% 92%;
 
-  /* Primary: Figma vivid blue */
-  --primary: 221 83% 53%;
+  /* #3870F2 — primary interactive blue */
+  --primary: 222 88% 58%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary: deep navy (for heading text compat) */
-  --secondary: 226 55% 13%;
+  /* #141A38 — dark navy secondary (used for heading text) */
+  --secondary: 233 47% 15%;
   --secondary-foreground: 0 0% 100%;
 
-  /* Muted */
-  --muted: 224 15% 94%;
-  --muted-foreground: 224 15% 45%;
+  /* Muted surfaces */
+  --muted: 231 60% 96%;
+  /* #7582A6 — most-used muted gray-purple */
+  --muted-foreground: 227 22% 55%;
 
-  /* Accent: same Figma vivid blue */
-  --accent: 221 83% 53%;
+  /* #1AD1B5 — teal accent */
+  --accent: 171 79% 46%;
   --accent-foreground: 0 0% 100%;
 
-  /* Destructive */
-  --destructive: 0 72% 51%;
+  /* #F04545 — danger red */
+  --destructive: 0 84% 61%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 226 58% 28%;
-  --chart-2: 221 83% 53%;
-  --chart-3: 192 58% 35%;
-  --chart-4: 142 60% 38%;
-  --chart-5: 38 85% 45%;
+  /* Status colors exposed as CSS vars */
+  --success: 152 67% 44%;
+  --warning: 40 95% 57%;
+  --info: 222 88% 58%;
+  --xp: 267 89% 62%;
+  --xp-bg: 272 57% 35%;
+
+  /* Charts */
+  --chart-1: 222 88% 58%;
+  --chart-2: 171 79% 46%;
+  --chart-3: 152 67% 44%;
+  --chart-4: 267 89% 62%;
+  --chart-5: 40 95% 57%;
 
   --app-font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
@@ -165,6 +182,10 @@
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
+/* ═══════════════════════════════════════════════════════════
+   DARK MODE — same palette, dark surfaces
+   Background: #0D1229 | Cards: #141A38 | Primary: #3870F2
+═══════════════════════════════════════════════════════════ */
 .dark {
   --button-outline: rgba(255,255,255, .12);
   --badge-outline: rgba(255,255,255, .07);
@@ -172,63 +193,67 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .08);
 
-  /* Figma: very dark navy background */
-  --background: 226 55% 7%;
-  /* White text */
+  /* #0D1229 — deep navy page background */
+  --background: 229 52% 11%;
   --foreground: 0 0% 100%;
-  /* Figma card border */
-  --border: 226 45% 18%;
-  /* Input fields slightly lifted */
-  --input: 226 45% 20%;
-  /* Figma vivid blue ring */
-  --ring: 221 83% 55%;
+  /* borders on dark */
+  --border: 233 42% 22%;
+  --input: 233 42% 25%;
+  /* #3870F2 ring */
+  --ring: 222 88% 58%;
 
-  /* Figma: elevated dark card */
-  --card: 226 50% 12%;
+  /* #141A38 — elevated card */
+  --card: 233 47% 15%;
   --card-foreground: 0 0% 100%;
-  --card-border: 226 45% 18%;
+  --card-border: 233 42% 22%;
 
-  /* Sidebar — deepest layer (Figma left panel dark) */
-  --sidebar: 226 58% 6%;
-  --sidebar-foreground: 210 30% 95%;
-  --sidebar-border: 226 52% 12%;
-  --sidebar-primary: 221 83% 55%;
+  /* Sidebar — deepest: darker than #0D1229 */
+  --sidebar: 229 58% 8%;
+  --sidebar-foreground: 228 51% 80%;
+  --sidebar-border: 229 52% 13%;
+  --sidebar-primary: 222 88% 58%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 226 52% 16%;
-  --sidebar-accent-foreground: 210 30% 95%;
-  --sidebar-ring: 221 83% 55%;
+  --sidebar-accent: 233 47% 20%;
+  --sidebar-accent-foreground: 228 51% 80%;
+  --sidebar-ring: 222 88% 58%;
 
   /* Popover */
-  --popover: 226 50% 12%;
+  --popover: 233 47% 15%;
   --popover-foreground: 0 0% 100%;
-  --popover-border: 226 45% 18%;
+  --popover-border: 233 42% 22%;
 
-  /* Primary — Figma vivid blue */
-  --primary: 221 83% 55%;
+  /* #3870F2 — primary */
+  --primary: 222 88% 58%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary — bright for heading text readability on dark bg */
-  --secondary: 220 35% 82%;
-  --secondary-foreground: 226 55% 8%;
+  /* #B2BFE5 — bright secondary for heading text on dark */
+  --secondary: 228 51% 80%;
+  --secondary-foreground: 229 52% 11%;
 
   /* Muted */
-  --muted: 226 45% 15%;
-  --muted-foreground: 225 25% 62%;
+  --muted: 233 42% 20%;
+  /* #7582A6 brightened slightly for dark readability */
+  --muted-foreground: 227 22% 68%;
 
-  /* Accent — same Figma vivid blue */
-  --accent: 221 83% 55%;
+  /* #1AD1B5 — teal accent */
+  --accent: 171 79% 46%;
   --accent-foreground: 0 0% 100%;
 
   /* Destructive */
-  --destructive: 4 80% 58%;
+  --destructive: 0 84% 61%;
   --destructive-foreground: 0 0% 100%;
 
-  /* Charts */
-  --chart-1: 221 83% 60%;
-  --chart-2: 192 72% 48%;
-  --chart-3: 197 75% 52%;
-  --chart-4: 148 60% 48%;
-  --chart-5: 36 90% 55%;
+  --success: 152 67% 44%;
+  --warning: 40 95% 57%;
+  --info: 222 88% 58%;
+  --xp: 267 89% 62%;
+  --xp-bg: 272 57% 35%;
+
+  --chart-1: 222 88% 62%;
+  --chart-2: 171 79% 50%;
+  --chart-3: 152 67% 48%;
+  --chart-4: 267 89% 66%;
+  --chart-5: 40 95% 62%;
 
   --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.50);
   --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.54);
