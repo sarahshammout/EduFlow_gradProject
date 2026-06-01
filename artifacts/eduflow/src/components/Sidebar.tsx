@@ -87,7 +87,7 @@ export default function Sidebar({ role }: SidebarProps) {
   };
 
   return (
-    <aside className="w-64 flex-shrink-0 h-screen bg-secondary flex flex-col sticky top-0">
+    <aside className="w-64 flex-shrink-0 h-screen flex flex-col sticky top-0" style={{ background: "#141838" }}>
       <div className="h-16 flex items-center px-6 border-b border-white/10">
         <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg bg-accent flex items-center justify-center">
@@ -96,7 +96,7 @@ export default function Sidebar({ role }: SidebarProps) {
           <span className="text-xl font-bold text-white tracking-tight">EduFlow</span>
         </div>
       </div>
-      <nav className="flex-1 overflow-y-auto py-4 px-3 text-[#141838]">
+      <nav className="flex-1 overflow-y-auto py-4 px-3">
         <ul className="space-y-1">
           {navItems.map((item) => (
             <li key={item.path}>
